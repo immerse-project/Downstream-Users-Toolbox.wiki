@@ -39,7 +39,7 @@ Make a directory
 mkdir my_toolbox_code
 cd my_toolbox_code
 ````
-get the code
+Get the code
 ````
 git clone git@github.com:immerse-project/Downstream-Users-Toolbox.git
 
