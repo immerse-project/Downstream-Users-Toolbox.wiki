@@ -5,11 +5,14 @@ Brief introduction to the Assessment/Analysis case
 Scripts to install your run-time environment
 
 e.g. if using python with conda:
+
 If needed install miniconda
-`
+
+````
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 sh Miniconda3-latest-Linux-x86_64.sh
-`
+````
+
 Install your dependencies to a conda environment
 eg
 '
