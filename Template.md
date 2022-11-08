@@ -21,7 +21,7 @@ conda create -n=py38 python=3.8 numpy>=1.22.3 matplotlib>=3.5.1 etc... # create 
 source activate  py38                   # activate new environment
 ````
 
-# Gather examples data
+# Gather example data
 
 Make a directory
 ````
@@ -42,7 +42,21 @@ cd my_toolbox_code
 get the code
 ````
 git clone git@github.com:immerse-project/Downstream-Users-Toolbox.git
+
+cd Downstream-Users-Toolbox<case-Study-name>
 ````
+
+# Start you jupyter notebook client
+e.g. in a web-broswer
+ https://jupyterhub-wekeo.apps.eumetsat.dpi.wekeo.eu/
+
+Load and run the example
+
+# Sample output
+
+Provide some nice figures here
+
+
 
 
 
