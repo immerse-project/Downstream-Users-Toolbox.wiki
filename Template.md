@@ -50,7 +50,7 @@ cd Downstream-Users-Toolbox<case-Study-name>
 e.g. in a web-broswer
  https://jupyterhub-wekeo.apps.eumetsat.dpi.wekeo.eu/
 
-Load and run the example
+# Load and run the example
 
 # Sample output
 
