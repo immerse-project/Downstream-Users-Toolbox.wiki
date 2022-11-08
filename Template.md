@@ -21,7 +21,7 @@ conda create -n=py38 python=3.8 numpy>=1.22.3 matplotlib>=3.5.1 etc... # create 
 source activate  py38                   # activate new environment
 ````
 
-#Gather examples data
+# Gather examples data
 
 Make a directory
 ````
@@ -32,9 +32,17 @@ Get the data
 ````
 wget https://where-my-data-is.com/my-data
 ````
-Clone the IMMERSE WP8 repository
+# Clone the IMMERSE WP8 repository
 
-
+Make a directory
+````
+mkdir my_toolbox_code
+cd my_toolbox_code
+````
+get the code
+````
+git clone git@github.com:immerse-project/Downstream-Users-Toolbox.git
+````
 
 
 
